@@ -1,0 +1,16 @@
+flask
+pandas
+numpy
+scikit-learn
+spacy
+pdfplumber
+python-docx
+beautifulsoup4
+requests
+joblib
+sentence-transformers
+openai
+streamlit
+plotly
+flashtext
+pdfminer.six
